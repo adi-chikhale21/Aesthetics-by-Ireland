@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Montserrat", sans-serif;
+  
+  --color-sage-50: #f4f5f4;
+  --color-sage-100: #e4e6e3;
+  --color-sage-200: #ccd1cb;
+  --color-sage-300: #a9b2a8;
+  --color-sage-400: #828f81;
+  --color-sage-500: #647163;
+  --color-sage-600: #4e594d;
+  --color-sage-700: #40493f;
+  --color-sage-800: #363d35;
+  --color-sage-900: #2e342d;
+  --color-sage-950: #181c18;
+  
+  /* The specific sage green from the logo image is roughly #c1c8bc or similar */
+  --color-brand-sage: #c1c8bc;
+  --color-brand-cream: #f5f2ed;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-cream text-sage-900;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
